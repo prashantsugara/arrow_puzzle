@@ -1,0 +1,31 @@
+PRIVACY POLICY
+
+This privacy policy applies to the Arrow Puzzle: Brain Teaser app (herein referred to as "Application") for mobile devices, which was created by Bittruth (herein referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
+
+1. INFORMATION COLLECTION AND USE
+The Application does not collect or transmit any personally identifiable information (PII) from its users. The Application only utilizes local storage (SharedPreferences) on your device to save game progress, high scores, lives, and undo counts. This data remains on your device and is not sent to the Service Provider.
+
+However, the Application uses third-party services that may collect information used to identify you. These third-party service providers have their own privacy policies detailing the data they collect:
+- Google Play Services: https://www.google.com/policies/privacy/
+- AdMob (Google Mobile Ads): https://support.google.com/admob/answer/6128543
+- Unity Ads: https://unity3d.com/legal/privacy-policy
+
+These third-party ad networks and services may collect device-specific information (such as your device model, operating system version, unique device identifiers like the Android Advertising ID, and mobile network information) to serve and personalize advertisements.
+
+2. LOG DATA
+In case of an error or crash in the Application, third-party libraries may collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol ("IP") address, device name, operating system version, the configuration of the app when utilizing the service, the time and date of your use of the service, and other statistics.
+
+3. COOKIES
+Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory. This service does not use these "cookies" explicitly. However, the Application may use third-party code and libraries that use "cookies" to collect information and improve their services.
+
+4. CHILDREN'S PRIVACY
+The Application does not address anyone under the age of 13. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. In the case the Service Provider discovers that a child under 13 has provided personal information, it will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider so that they will be able to take the necessary actions.
+
+5. SECURITY
+The Service Provider values your trust in providing us your information, thus they are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and the Service Provider cannot guarantee its absolute security.
+
+6. CHANGES TO THIS PRIVACY POLICY
+The Service Provider may update this Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. The Service Provider will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted.
+
+7. CONTACT US
+If you have any questions or suggestions about this Privacy Policy, do not hesitate to contact the Service Provider at: bittruth1solutions@gmail.com (or via your developer channel).
